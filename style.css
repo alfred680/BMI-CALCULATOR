@@ -1,0 +1,33 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.calcul{
+    border: solid;
+    color: black;
+    width: 500px;
+    padding: 50px;
+    margin-top: 150px;
+    background-color: aliceblue;
+}
+
+
+.button{
+    padding: 5px 20px;
+    text-align: center;
+    margin-top: 20px;
+    background-color: rgb(40, 40, 122);
+    color: white;
+    
+}
+
+body{
+    background-image: url(./image/background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#head{
+    margin-bottom: 40px;
+}
